@@ -1,20 +1,20 @@
-# 💡 SHMUP Game - Concept Doc
+# 💡 Pool Frenzy! - Concept Doc
 
 ## Executive Summary
 
 ### 📄 Overview
 
-* **Title:** _Untitled_ SHMUP Game
+* **Title:** Pool Frenzy!
 * **Genre / Style:** Casual Arcade / Shoot ’em Up (SHMUP)
 * **Platform(s):** Web (Unity WebGL)
 * **Target Audience:** Ages 10–14 (ESRB E10+), motivated by excitement, challenge, expression, and mastery.
 
 ### Vision Statement
-_Untitled SHMUP_ Game challenges players to stay focused, adapt under pressure, and build confidence through skillful play. Players should feel a growing sense of accomplishment as they overcome increasingly difficult encounters and improve their performance.
+Pool Frenzy! challenges players to stay focused, adapt under pressure, and build confidence through skillful play. Players should feel a growing sense of accomplishment as they overcome increasingly difficult encounters and improve their performance.
 
 ### Razor Statement
 
-_Untitled_ SHMUP Game is a vibrant, fast-paced shoot ’em up where players dodge attacks, destroy enemies, and use environmental cover to survive and earn a high score. **Move smart. Shoot straight. Stay alive!**
+Pool Frenzy! is an exciting game where players must make an incoming wave of shots in a game of pool! Watch out, though, as getting the cue ball or an **8 ball** could mean the end!
 
 ## Target Audience
 
@@ -34,7 +34,7 @@ _Untitled_ SHMUP Game is a vibrant, fast-paced shoot ’em up where players dodg
 
 ### Game Objective
 
-Players control a ship or character navigating a continuously scrolling environment or arena. They must survive enemy waves, dodge incoming attacks, use environmental cover strategically, and maximize their score over 1–2 minutes of intense gameplay.
+Players control a pool cue within a pool table. They must survive waves of new balls, avoid falling into the pockets themselves, use the cue strategically, and maximize their score over 1 minute of intense gameplay.
 
 ### Gameplay Loop (High-Level)
 
@@ -52,12 +52,12 @@ Players control a ship or character navigating a continuously scrolling environm
 
 ### Premise
 
-**TBD**
+A pool cue is controlling a cue ball that needs to remove the rest of the balls from the table without falling in or pocketing an 8 Ball!
 
 ### Setting / Theme
 
-**TBD**
+Pool House
 
 ### Art Style
 
-**TBD**
+Realistic with PBR materials
