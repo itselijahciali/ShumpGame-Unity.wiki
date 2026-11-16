@@ -66,6 +66,305 @@
 
 ---
 
+## Textures
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | fine_grained_wood_col_1k |
+| **Asset Image** | ![](images/fine_grained_wood_col_1k.jpg) |
+| **Asset Type** | Texture |
+| **Format** | jpg/exr |
+| **Source / Origin** | Free |
+| **Creator / Composer** | Poly Haven |
+| **URL / Reference** | https://polyhaven.com/a/fine_grained_wood |
+| **License / Usage Rights** | CC0 |
+| **Intended Use** | Textures for top of Pool Table |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | lacquered_cherry_wood_diff_1k |
+| **Asset Image** | ![](images/lacquered_cherry_wood_diff_1k.jpg) |
+| **Asset Type** | Texture |
+| **Format** | jpg/exr |
+| **Source / Origin** | Free |
+| **Creator / Composer** | Poly Haven |
+| **URL / Reference** | https://polyhaven.com/a/lacquered_cherry_wood |
+| **License / Usage Rights** | CC0 |
+| **Intended Use** | Textures for base of Pool Table |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | leather_red_03_coll1_1k |
+| **Asset Image** | ![](images/leather_red_03_coll1_1k.png) |
+| **Asset Type** | Texture |
+| **Format** | png/exr |
+| **Source / Origin** | Free |
+| **Creator / Composer** | Poly Haven |
+| **URL / Reference** | https://polyhaven.com/a/leather_red_03 |
+| **License / Usage Rights** | CC0 |
+| **Intended Use** | Textures for pockets of Pool Table |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | caban_diff_1k |
+| **Asset Image** | ![](images/caban_diff_1k.jpg) |
+| **Asset Type** | Texture |
+| **Format** | jpg/exr |
+| **Source / Origin** | Free |
+| **Creator / Composer** | Poly Haven |
+| **URL / Reference** | https://polyhaven.com/a/caban |
+| **License / Usage Rights** | CC0 |
+| **Intended Use** | Textures for felt of Pool Table |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+| **Notes** | Modified in Photoshop for green hue |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | fireplace_1k.exr |
+| **Asset Image** | ![](images/envpreview.png) |
+| **Asset Type** | Environment HDRI |
+| **Format** | exr |
+| **Source / Origin** | Free |
+| **Creator / Composer** | Poly Haven |
+| **URL / Reference** | https://polyhaven.com/a/fireplace |
+| **License / Usage Rights** | CC0 |
+| **Intended Use** | Poolhouse environment |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | \[1-15](Stripe/Solid).png |
+| **Asset Image** | ![](images/ballpreview.jpg) |
+| **Asset Type** | Texture |
+| **Format** | png |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Pool Ball Textures |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+| **Notes** | Created in Photoshop |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | BallRoughness.png |
+| **Asset Image** | ![](images/BallRoughness.png) |
+| **Asset Type** | Texture |
+| **Format** | png |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Pool Ball PBR Textures |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+| **Notes** | Created in Photoshop |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | CueTex.png |
+| **Asset Image** | ![](images/CueTex.png) |
+| **Asset Type** | Texture |
+| **Format** | png |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Pool Cue Texture |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+| **Notes** | Created in Photoshop |
+
+### Models
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | PoolTable.obj |
+| **Asset Image** | ![](images/TablePreview.png) |
+| **Asset Type** | Model |
+| **Format** | obj |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Pool Table Model |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+| **Notes** | Created in Blender |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | PoolCue.obj |
+| **Asset Image** | ![](images/CuePreview.png) |
+| **Asset Type** | Model |
+| **Format** | obj |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Pool Cue Model |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | N/A |
+| **Approval Status** | N/A |
+| **Notes** | Created in Blender |
+
+### Scripts
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | BallSpawn.cs |
+| **Asset Type** | C# Script |
+| **Format** | cs |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Ball Spawner Logic |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | Ball Prefab, PoolBall.cs, Boundary Empty with Box Collider |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | GameManager.cs |
+| **Asset Type** | C# Script |
+| **Format** | cs |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Gameplay Loop Manager |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | BallSpawn.cs, UI Text Elements |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | PoolBall.cs |
+| **Asset Type** | C# Script |
+| **Format** | cs |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Ball Initialization Logic |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | None |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | MouseCameraControl.cs |
+| **Asset Type** | C# Script |
+| **Format** | cs |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Camera Movement |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | InputSystem |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | MouseCameraControl.cs |
+| **Asset Type** | C# Script |
+| **Format** | cs |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Camera Movement |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | InputSystem |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | PocketCollision.cs |
+| **Asset Type** | C# Script |
+| **Format** | cs |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Handles ball detection handling in pocket |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | Game Manager, Ball Spawner, Cue Ball RigidBody |
+| **Approval Status** | N/A |
+
+| Name | Details |
+|--------|-------------|
+| **Asset File Name** | PoolCueControl.cs |
+| **Asset Type** | C# Script |
+| **Format** | cs |
+| **Source / Origin** | Self |
+| **Creator / Composer** | Elijah Ciali |
+| **License / Usage Rights** | Self-Made |
+| **Intended Use** | Controls the pool cue |
+| **Status** | Final |
+| **Team Member Responsible** | Elijah Ciali |
+| **Date Added / Updated** | 11/14/26 |
+| **Version Number** | v1 |
+| **Dependencies** | Cue Ball RigidBody, Game Manager, Main Camera |
+| **Approval Status** | N/A |
+
 ### Asset Table Template
 
 | Name | Details |

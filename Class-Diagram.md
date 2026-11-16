@@ -4,3 +4,4 @@ The class diagram provides a visual representation of the game's code structure,
 
 ## Code Structure
 
+TODO: Generate in-class
